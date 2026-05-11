@@ -7,3 +7,10 @@ firebasekey.json
 # Python cache
 __pycache__/
 *.pyc
+
+# VS Code (important)
+.vscode/
+
+# OS files (optional but professional)
+.DS_Store
+Thumbs.db
